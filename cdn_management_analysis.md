@@ -313,6 +313,11 @@ This approach:
 
 ## Appendix: Technical Architecture Diagram
 
+> For a richer visual, see the [interactive SVG diagram](cdn_architecture_comparison.svg).
+
+<details>
+<summary>ASCII Diagram</summary>
+
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                     GitOps Layer (Optional)                  │
@@ -344,3 +349,4 @@ This approach:
 └──────────────────┘           └──────────────────┘
 ```
 
+</details>
